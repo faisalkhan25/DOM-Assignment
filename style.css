@@ -8,18 +8,27 @@ html,
 body {
      height: 100%;
      width: 100%;
-     background-color: rgba(0, 0, 0, 0.396);
+     background-color: rgba(156, 152, 152, 0.396);
+     
 }
 
-main{
+main {
+
     height: 100%;
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
 }
 
-main .form{
+main .form {
     height: fit-content;
     width: 50%;
     border: 2px solid black;
+    padding: 15px;
+    background-color: rgba(17, 255, 0, 0.311);
+    border-radius: 15px;
+    
 }
 
 main .form form {
@@ -28,8 +37,8 @@ main .form form {
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    padding: 20px;
+    gap: 10px;
+    
 }
 
 main .form form input {
@@ -40,6 +49,7 @@ main .form form input {
 main .form form .options label{
     color: white;
     font-size: 20px;
+    margin-right: 10px;
 }
 
 main .form form .options select{
@@ -49,12 +59,34 @@ main .form form .options select{
 
 main .form form button{
     border-radius: 10px;
-    background-color: blue;
+    background-color: rgba(0, 0, 255, 0.563);
     color:white;
     padding: 10px;
     width: 15%;
 
-    margin-left: 25%;
+    margin-left: 40%;
 
     cursor: pointer;
+}
+
+main .task{
+    height: auto;
+    width: 100%;
+    margin-top: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+main .task .task-card {
+    width: 30%;
+    height: fit-content;
+    border: 2px solid black;
+    background-color: white;
+    padding: 15px;
+
+    box-shadow: 2px 2px 5px black;
+
+    background-color: rgb(220, 175, 91);
+
 }
